@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dream.dev | Code Your Vision</title>
+    <meta
+      name="description"
+      content="Dream.dev - A software development team specializing in high-performance web and mobile applications."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+            colors: {
+              slate: {
+                850: "#151e2e",
+                950: "#020617",
+              },
+              accent: {
+                blue: "#3b82f6", // Corporate Blue
+                green: "#22c55e", // Subtle Green for highlights
+              },
+            },
+            animation: {
+              "pulse-slow": "pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+              "bg-pan": "bg-pan 30s linear infinite",
+            },
+            keyframes: {
+              "bg-pan": {
+                "0%": { "background-position": "0% 50%" },
+                "100%": { "background-position": "100% 50%" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;800&display=swap");
+
+      body {
+        font-family: "Inter", sans-serif;
+      }
+
+      .gradient-bg-hero {
+        background: linear-gradient(-45deg, #020617, #1e3a8a, #020617, #0f172a);
+        background-size: 400% 400%;
+        animation: bg-pan 20s ease infinite;
+      }
+
+      .gradient-text {
+        background: linear-gradient(135deg, #60a5fa, #3b82f6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .service-card:hover {
+        box-shadow: 0 10px 40px rgba(59, 130, 246, 0.2);
+        border-color: #3b82f6;
+        transform: translateY(-5px);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-slate-950 text-white overflow-x-hidden selection:bg-accent-blue selection:text-white"
+  >
+    <!-- Navbar -->
+    <nav
+      class="sticky top-0 w-full z-50 bg-slate-950/90 backdrop-blur-sm border-b border-slate-800"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between"
+      >
+        <div
+          class="text-2xl font-bold font-mono tracking-tighter text-white flex items-center gap-1"
+        >
+          <span class="text-accent-blue font-extrabold">&#123;</span
+          >Dream.dev<span class="text-accent-blue font-extrabold">&#125;</span>
+        </div>
+        <div
+          class="hidden md:flex space-x-8 text-sm font-medium text-slate-400"
+        >
+          <a href="#services" class="hover:text-accent-blue transition"
+            >Services</a
+          >
+          <a href="#process" class="hover:text-accent-blue transition"
+            >Our Process</a
+          >
+          <a href="#projects" class="hover:text-accent-blue transition"
+            >Projects</a
+          >
+          <a href="#team" class="hover:text-accent-blue transition">Team</a>
+        </div>
+        <a
+          href="#contact"
+          class="px-5 py-2 bg-accent-blue hover:bg-blue-600 text-white font-semibold rounded text-sm transition shadow-lg shadow-blue-500/30"
+        >
+          Start Project
+        </a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="gradient-bg-hero min-h-screen flex items-center pt-20 pb-20 px-6 border-b border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto text-center">
+        <p
+          class="text-sm font-mono text-accent-blue mb-4 uppercase tracking-wider"
+        >
+          Software Development Team
+        </p>
+        <h1
+          class="text-6xl md:text-8xl font-extrabold tracking-tight mb-8 leading-tight"
+        >
+          We <span class="gradient-text">Code Your</span>
+          <br class="hidden md:inline" />
+          Vision into Reality.
+        </h1>
+        <p class="text-slate-300 text-xl max-w-3xl mx-auto mb-10">
+          Dream.dev is a collective of specialized developers and creative
+          problem-solvers, committed to building scalable, high-performance web
+          and mobile applications that drive business growth.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a
+            href="#contact"
+            class="px-10 py-4 bg-accent-blue hover:bg-blue-600 text-white font-bold rounded-lg transition text-lg shadow-xl shadow-blue-500/40"
+          >
+            Get a Free Estimate
+          </a>
+          <a
+            href="#projects"
+            class="px-10 py-4 border border-slate-700 hover:border-white/50 text-white font-bold rounded-lg transition text-lg"
+          >
+            See Our Work
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-6 bg-slate-950">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold mb-4">Our Core Services</h2>
+          <p class="text-slate-400 text-lg">
+            Full-stack solutions engineered for performance and user delight.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Service 1: Web Application Development -->
+          <div
+            class="service-card p-8 bg-slate-900 border border-slate-800 rounded-xl transition duration-300"
+          >
+            <div
+              class="w-12 h-12 bg-accent-blue/10 rounded-full flex items-center justify-center mb-6 text-accent-blue"
+            >
+              <i data-lucide="monitor" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-3">Web Applications</h3>
+            <p class="text-slate-400 mb-4">
+              We build modern, scalable web platforms using React, Next.js, and
+              robust cloud infrastructure, ensuring blazing-fast user
+              experiences.
+            </p>
+            <ul class="text-sm space-y-2 text-slate-300">
+              <li class="flex items-center gap-2">
+                <span class="text-accent-green">✓</span> Frontend (React, Vue)
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-accent-green">✓</span> Backend (Node.js,
+                Python)
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-accent-green">✓</span> Cloud Deployment (AWS,
+                Vercel)
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service 2: Mobile Development -->
+          <div
+            class="service-card p-8 bg-slate-900 border border-slate-800 rounded-xl transition duration-300"
+          >
+            <div
+              class="w-12 h-12 bg-accent-blue/10 rounded-full flex items-center justify-center mb-6 text-accent-blue"
+            >
+              <i data-lucide="smartphone" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-3">Cross-Platform Mobile</h3>
+            <p class="text-slate-400 mb-4">
+              Develop high-quality mobile apps for iOS and Android
+              simultaneously using React Native, guaranteeing native performance
+              and look-and-feel.
+            </p>
+            <ul class="text-sm space-y-2 text-slate-300">
+              <li class="flex items-center gap-2">
+                <span class="text-accent-green">✓</span> React Native Expertise
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-accent-green">✓</span> Native Module
+                Integration
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-accent-green">✓</span> App Store Submission
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service 3: UX/UI and Design -->
+          <div
+            class="service-card p-8 bg-slate-900 border border-slate-800 rounded-xl transition duration-300"
+          >
+            <div
+              class="w-12 h-12 bg-accent-blue/10 rounded-full flex items-center justify-center mb-6 text-accent-blue"
+            >
+              <i data-lucide="palette" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-3">Product Design & UX</h3>
+            <p class="text-slate-400 mb-4">
+              We don't just write code; we ensure the final product is
+              intuitive, accessible, and drives user conversion and retention.
+            </p>
+            <ul class="text-sm space-y-2 text-slate-300">
+              <li class="flex items-center gap-2">
+                <span class="text-accent-green">✓</span> Wireframing &
+                Prototyping
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-accent-green">✓</span> Usability Testing
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-accent-green">✓</span> Performance Audits
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section
+      id="process"
+      class="py-24 px-6 bg-slate-900 border-t border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold mb-4">Our Development Process</h2>
+          <p class="text-slate-400 text-lg">
+            A clear, collaborative, and agile approach to successful delivery.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-12 relative">
+          <!-- Connecting lines (for desktop visual appeal) -->
+          <div
+            class="hidden md:block absolute top-12 left-1/4 w-1/2 h-1 border-t border-dashed border-slate-700"
+          ></div>
+
+          <!-- Step 1: Discover & Plan -->
+          <div class="text-center relative">
+            <div
+              class="w-16 h-16 rounded-full bg-accent-blue/10 border-4 border-accent-blue/30 text-accent-blue inline-flex items-center justify-center mx-auto mb-4 transition duration-500 group hover:bg-accent-blue hover:text-white"
+            >
+              <i data-lucide="lightbulb" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">1. Strategy & Scope</h3>
+            <p class="text-slate-400 text-sm">
+              Detailed requirement gathering, wireframing, and establishing the
+              technical architecture and project roadmap.
+            </p>
+          </div>
+
+          <!-- Step 2: Build & Iterate -->
+          <div class="text-center relative">
+            <div
+              class="w-16 h-16 rounded-full bg-accent-blue/10 border-4 border-accent-blue/30 text-accent-blue inline-flex items-center justify-center mx-auto mb-4 transition duration-500 group hover:bg-accent-blue hover:text-white"
+            >
+              <i data-lucide="code" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">2. Development & QA</h3>
+            <p class="text-slate-400 text-sm">
+              Agile development sprints, continuous integration, frequent client
+              demos, and rigorous quality assurance.
+            </p>
+          </div>
+
+          <!-- Step 3: Deploy & Scale -->
+          <div class="text-center relative">
+            <div
+              class="w-16 h-16 rounded-full bg-accent-blue/10 border-4 border-accent-blue/30 text-accent-blue inline-flex items-center justify-center mx-auto mb-4 transition duration-500 group hover:bg-accent-blue hover:text-white"
+            >
+              <i data-lucide="rocket" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">3. Launch & Support</h3>
+            <p class="text-slate-400 text-sm">
+              Seamless deployment, post-launch monitoring, performance
+              optimization, and ongoing maintenance support.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section
+      id="projects"
+      class="py-24 px-6 bg-slate-950 border-t border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold mb-4">Featured Projects</h2>
+          <p class="text-slate-400 text-lg">
+            A glimpse into the diverse challenges we've successfully tackled.
+          </p>
+        </div>
+
+        <div class="space-y-16">
+          <!-- Project 1 -->
+          <div
+            class="grid lg:grid-cols-2 gap-12 items-center p-6 bg-slate-900 rounded-xl border border-slate-800 hover:border-slate-700 transition duration-300"
+          >
+            <div>
+              <span class="text-sm font-mono text-accent-green mb-2 block"
+                >Case Study 01</span
+              >
+              <h3 class="text-3xl font-bold mb-4 text-white">
+                Interactive Educational Platform
+              </h3>
+              <p class="text-slate-400 mb-6">
+                Developed a custom block-based coding editor for K-12 education,
+                featuring sprite animation and real-time execution. Reduced
+                learning curve by 40% compared to previous text-based solutions.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="px-3 py-1 bg-slate-800 text-xs text-accent-blue rounded-full"
+                  >React/Vite</span
+                >
+                <span
+                  class="px-3 py-1 bg-slate-800 text-xs text-accent-blue rounded-full"
+                  >Custom Editor</span
+                >
+                <span
+                  class="px-3 py-1 bg-slate-800 text-xs text-accent-blue rounded-full"
+                  >Educational Tech</span
+                >
+              </div>
+              <a
+                href="#"
+                class="inline-flex items-center gap-2 font-bold text-accent-blue hover:text-blue-400 transition"
+              >
+                View Full Case Study
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <div
+              class="h-64 bg-slate-800 rounded-lg flex items-center justify-center text-slate-500 text-sm overflow-hidden"
+            >
+              <!-- Placeholder for Project Screenshot/Mockup -->
+              <img
+                src="./padma.png"
+                alt="Project Mockup"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div
+            class="grid lg:grid-cols-2 gap-12 items-center p-6 bg-slate-900 rounded-xl border border-slate-800 hover:border-slate-700 transition duration-300"
+          >
+            <div
+              class="h-64 bg-slate-800 rounded-lg flex items-center justify-center text-slate-500 text-sm overflow-hidden order-last lg:order-first"
+            >
+              <!-- Placeholder for Project Screenshot/Mockup -->
+              <img
+                src="./iot.jpg"
+                alt="Project Mockup"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div>
+              <span class="text-sm font-mono text-accent-green mb-2 block"
+                >Case Study 02</span
+              >
+              <h3 class="text-3xl font-bold mb-4 text-white">
+                IoT Sensor Dashboard
+              </h3>
+              <p class="text-slate-400 mb-6">
+                Engineered a React Native mobile application for real-time
+                monitoring and control of ESP8266-based sensor networks in smart
+                homes. Improved data latency by 60%.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="px-3 py-1 bg-slate-800 text-xs text-accent-blue rounded-full"
+                  >React Native</span
+                >
+                <span
+                  class="px-3 py-1 bg-slate-800 text-xs text-accent-blue rounded-full"
+                  >IoT</span
+                >
+                <span
+                  class="px-3 py-1 bg-slate-800 text-xs text-accent-blue rounded-full"
+                  >Real-time Data</span
+                >
+              </div>
+              <a
+                href="#"
+                class="inline-flex items-center gap-2 font-bold text-accent-blue hover:text-blue-400 transition"
+              >
+                View Full Case Study
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section
+      id="team"
+      class="py-24 px-6 bg-slate-900 border-t border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold mb-4">Meet the Dream Team</h2>
+          <p class="text-slate-400 text-lg">
+            A dynamic group of co-founders, friends, and specialized experts.
+          </p>
+        </div>
+
+        <!-- Team grid updated to 4 columns -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+          <!-- Team Member 1 (Kyaw Naing - Leader) -->
+          <div
+            class="p-8 bg-slate-950 rounded-xl border border-slate-800 hover:border-accent-blue/70 transition duration-300"
+          >
+            <img
+              src="https://placehold.co/120x120/334155/f1f5f9?text=KN"
+              alt="Kyaw Naing Photo"
+              class="w-28 h-28 rounded-full mx-auto mb-4 border-4 border-accent-blue/50"
+            />
+            <h3 class="text-xl font-bold text-white">Kyaw Naing</h3>
+            <p class="text-accent-blue mb-3">Co-Founder & Lead Architect</p>
+            <p class="text-sm text-slate-400">
+              The strategic mind behind our scalable systems. Expert in robust
+              backend APIs, secure infrastructure, and project leadership.
+            </p>
+          </div>
+
+          <!-- Team Member 2 (Kaung Moon San) -->
+          <div
+            class="p-8 bg-slate-950 rounded-xl border border-slate-800 hover:border-slate-700 transition duration-300"
+          >
+            <img
+              src="https://placehold.co/120x120/334155/f1f5f9?text=KMS"
+              alt="Kaung Moon San Photo"
+              class="w-28 h-28 rounded-full mx-auto mb-4 border-4 border-slate-700"
+            />
+            <h3 class="text-xl font-bold text-white">Kaung Moon San</h3>
+            <p class="text-slate-400 mb-3">Co-Founder & Principal Developer</p>
+            <p class="text-sm text-slate-400">
+              The principal force for front-end innovation, specializing in
+              React/Next.js, UI/UX implementation, and high-performance
+              applications.
+            </p>
+          </div>
+
+          <!-- Team Member 3 (Kyaw Thu - Designer/Marketing) -->
+          <div
+            class="p-8 bg-slate-950 rounded-xl border border-slate-800 hover:border-slate-700 transition duration-300"
+          >
+            <img
+              src="https://placehold.co/120x120/334155/f1f5f9?text=KT"
+              alt="Kyaw Thu Photo"
+              class="w-28 h-28 rounded-full mx-auto mb-4 border-4 border-slate-700"
+            />
+            <h3 class="text-xl font-bold text-white">Kyaw Thu</h3>
+            <p class="text-slate-400 mb-3">
+              Co-Founder & Design/Marketing Lead
+            </p>
+            <p class="text-sm text-slate-400">
+              Drives visual identity, user experience design, and strategic
+              marketing, bridging code with customer engagement.
+            </p>
+          </div>
+
+          <!-- Team Member 4 (Wai Yan - Developer) -->
+          <div
+            class="p-8 bg-slate-950 rounded-xl border border-slate-800 hover:border-slate-700 transition duration-300"
+          >
+            <img
+              src="https://placehold.co/120x120/334155/f1f5f9?text=WY"
+              alt="Wai Yan Photo"
+              class="w-28 h-28 rounded-full mx-auto mb-4 border-4 border-slate-700"
+            />
+            <h3 class="text-xl font-bold text-white">Wai Yan</h3>
+            <p class="text-slate-400 mb-3">Co-Founder & Full-Stack Engineer</p>
+            <p class="text-sm text-slate-400">
+              Versatile developer focused on optimizing build performance,
+              quality assurance, and cross-platform compatibility.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section
+      id="contact"
+      class="py-24 px-6 bg-slate-950 border-t border-slate-800"
+    >
+      <div
+        class="max-w-4xl mx-auto text-center p-12 bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl shadow-blue-900/20"
+      >
+        <i
+          data-lucide="send"
+          class="w-12 h-12 text-accent-blue mx-auto mb-4"
+        ></i>
+        <h2 class="text-4xl font-bold mb-4">Ready to Transform Your Idea?</h2>
+        <p class="text-slate-400 mb-8 text-lg">
+          Let's discuss your project goals, timelines, and how Dream.dev can be
+          the development partner that codes your vision into success.
+        </p>
+        <a
+          href="mailto:contact@dream.dev"
+          class="inline-flex items-center gap-2 px-8 py-4 bg-accent-blue hover:bg-blue-600 text-white font-bold rounded-lg transition text-lg"
+        >
+          Start the Conversation Today
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="bg-slate-950 py-12 border-t border-slate-900 text-slate-500 text-sm"
+    >
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+        <div>
+          <div class="text-xl font-bold font-mono text-white mb-4">
+            <span class="text-accent-blue font-extrabold">&#123;</span
+            >Dream.dev<span class="text-accent-blue font-extrabold"
+              >&#125;</span
+            >
+          </div>
+          <p class="max-w-xs">
+            Building the future of software, one ambitious project at a time.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Navigation</h4>
+          <ul class="space-y-2">
+            <li>
+              <a href="#services" class="hover:text-accent-blue">Services</a>
+            </li>
+            <li>
+              <a href="#process" class="hover:text-accent-blue">Process</a>
+            </li>
+            <li>
+              <a href="#projects" class="hover:text-accent-blue">Projects</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Connect</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-accent-blue">Careers</a></li>
+            <li><a href="#" class="hover:text-accent-blue">Blog</a></li>
+            <li>
+              <a href="#contact" class="hover:text-accent-blue">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Contact Info</h4>
+          <p>Email: contact@dream.dev</p>
+          <p>Location: Worldwide (Remote)</p>
+        </div>
+      </div>
+      <div
+        class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-slate-900 flex justify-between flex-wrap text-xs"
+      >
+        <div>© 2024 Dream.dev. All rights reserved.</div>
+        <div class="flex space-x-4">
+          <a href="#" class="hover:text-white">Privacy Policy</a>
+          <a href="#" class="hover:text-white">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Initialize Lucide Icons
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
