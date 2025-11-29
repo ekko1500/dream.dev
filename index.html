@@ -66,6 +66,39 @@
         border-color: #3b82f6;
         transform: translateY(-5px);
       }
+
+      /* Custom list style for project details */
+      .project-details ul {
+        list-style: none;
+        padding-left: 0;
+      }
+      .project-details li {
+        position: relative;
+        padding-left: 1.5rem;
+        margin-bottom: 0.5rem;
+        color: #94a3b8;
+      }
+      .project-details li::before {
+        content: "\2022"; /* Bullet point */
+        color: #22c55e;
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-left: -1em;
+        position: absolute;
+        left: 0;
+      }
+      /* Custom icon list for achievements */
+      .achievements-list li {
+        position: relative;
+        padding-left: 2rem;
+        margin-bottom: 0.75rem;
+      }
+      .achievements-list li i {
+        position: absolute;
+        left: 0;
+        top: 4px;
+      }
     </style>
   </head>
   <body
@@ -81,8 +114,11 @@
         <div
           class="text-2xl font-bold font-mono tracking-tighter text-white flex items-center gap-1"
         >
-          <span class="text-accent-blue font-extrabold">&#123;</span
-          >Dream.dev<span class="text-accent-blue font-extrabold">&#125;</span>
+          <img
+            src="./logo.png"
+            alt="Dream.dev Logo"
+            class="h-14 w-14"
+          />Dream.dev
         </div>
         <div
           class="hidden md:flex space-x-8 text-sm font-medium text-slate-400"
@@ -97,6 +133,12 @@
             >Projects</a
           >
           <a href="#team" class="hover:text-accent-blue transition">Team</a>
+          <!-- New link for Kyaw Naing's Portfolio -->
+          <a
+            href="#kyaw-naing-portfolio"
+            class="hover:text-accent-blue transition"
+            >KN's Portfolio</a
+          >
         </div>
         <a
           href="#contact"
@@ -311,14 +353,16 @@
       </div>
     </section>
 
-    <!-- Featured Projects -->
+    <!-- Featured Projects (Existing) -->
     <section
       id="projects"
       class="py-24 px-6 bg-slate-950 border-t border-slate-800"
     >
       <div class="max-w-7xl mx-auto">
         <div class="text-center mb-16">
-          <h2 class="text-4xl font-bold mb-4">Featured Projects</h2>
+          <h2 class="text-4xl font-bold mb-4">
+            Featured Projects (Client Work)
+          </h2>
           <p class="text-slate-400 text-lg">
             A glimpse into the diverse challenges we've successfully tackled.
           </p>
@@ -457,6 +501,11 @@
             <p class="text-sm text-slate-400">
               The strategic mind behind our scalable systems. Expert in robust
               backend APIs, secure infrastructure, and project leadership.
+              <br /><a
+                href="#kyaw-naing-portfolio"
+                class="text-xs text-accent-green hover:text-green-400 font-semibold mt-2 inline-block"
+                >View Full Profile →</a
+              >
             </p>
           </div>
 
@@ -516,6 +565,264 @@
         </div>
       </div>
     </section>
+
+    <!-- Kyaw Naing's Detailed Portfolio Section (NEW) -->
+    <section
+      id="kyaw-naing-portfolio"
+      class="py-24 px-6 bg-slate-950 border-t border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold mb-2 text-accent-blue">
+            Kyaw Naing's Portfolio
+          </h2>
+          <h3 class="text-2xl font-semibold mb-4 text-white">
+            Lead Architect, Project Leader, and Full-Stack Developer
+          </h3>
+          <p class="text-slate-400 text-lg max-w-3xl mx-auto">
+            A collection of high-impact academic and freelance projects
+            demonstrating expertise in business digitization, real-time
+            tracking, and multi-vendor platforms.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-10">
+          <!-- Main Content Column -->
+          <div class="lg:col-span-2 space-y-12">
+            <h4
+              class="text-2xl font-bold text-white border-b border-slate-800 pb-2"
+            >
+              Academic & Freelance Projects
+            </h4>
+
+            <!-- Project 1: Kyaw Family Scaffolding -->
+            <div
+              class="p-6 bg-slate-900 rounded-xl border border-slate-800 project-details"
+            >
+              <h5 class="text-xl font-bold text-white mb-2">
+                Kyaw Family Scaffolding
+              </h5>
+              <a
+                href="https://kyawfamilyscaffolding.com"
+                target="_blank"
+                class="text-accent-green hover:text-green-400 text-sm mb-3 block truncate"
+                >https://kyawfamilyscaffolding.com</a
+              >
+              <p class="text-slate-400 mb-4">
+                A comprehensive sales and rental management system for KFS and
+                MC Scaffolding Group, streamlining inventory, sales, rentals,
+                expenses, and automating customer communication.
+              </p>
+              <p class="text-white font-semibold mb-2">Key Components:</p>
+              <ul class="text-sm space-y-1">
+                <li>
+                  <strong>Admin Panel:</strong> Manages users, inventory,
+                  rentals, sales records, expenses, and automated email
+                  notifications.
+                </li>
+                <li>
+                  <strong>Staff Panel:</strong> Tracks rental and sales
+                  transactions, manages inventory, and updates records.
+                </li>
+                <li>
+                  <strong>Customer Interface:</strong> Customers can view
+                  available products and interact via automated notifications.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Project 2: Construction Site Tracking & Management System -->
+            <div
+              class="p-6 bg-slate-900 rounded-xl border border-slate-800 project-details"
+            >
+              <h5 class="text-xl font-bold text-white mb-2">
+                Construction Site Tracking & Management System
+              </h5>
+              <a
+                href="https://mgamm.com"
+                target="_blank"
+                class="text-accent-green hover:text-green-400 text-sm mb-3 block truncate"
+                >https://mgamm.com</a
+              >
+              <p class="text-slate-400 mb-4">
+                A comprehensive construction site management system for MGA
+                (Myanmar Group Ayeyarwady Construction Company) to digitalize
+                and centralize site operations and labor management.
+              </p>
+              <p class="text-white font-semibold mb-2">Key Components:</p>
+              <ul class="text-sm space-y-1">
+                <li>
+                  <strong>Admin Panel:</strong> Manages users, projects,
+                  expenses, purchases, salaries, and site-level reports.
+                </li>
+                <li>
+                  <strong>Accountant Panel:</strong> Handles wage calculations,
+                  salary disbursements, expense tracking, and financial
+                  reporting.
+                </li>
+                <li>
+                  <strong>Site Manager Panel:</strong> Tracks labour attendance,
+                  monitors site progress, and manages day-to-day site
+                  operations.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Project 3: MMProductZone -->
+            <div
+              class="p-6 bg-slate-900 rounded-xl border border-slate-800 project-details"
+            >
+              <h5 class="text-xl font-bold text-white mb-2">
+                MMProductZone (Multi-Vendor ECommerce)
+              </h5>
+              <p class="text-slate-400 mb-4">
+                A web-based multi-vendor eCommerce platform developed for
+                Burmese retailers, supporting multiple vendors, dynamic product
+                management, and seamless order/customer interaction.
+              </p>
+              <p class="text-white font-semibold mb-2">Key Components:</p>
+              <ul class="text-sm space-y-1">
+                <li>
+                  <strong>Admin Panel:</strong> Manages sellers, categories,
+                  payments, coupons, shipping rules, refunds, and platform
+                  analytics.
+                </li>
+                <li>
+                  <strong>Seller Panel:</strong> Vendors list products, manage
+                  inventory, handle orders, track deliveries, and communicate
+                  with customers.
+                </li>
+                <li>
+                  <strong>Customer Web Interface:</strong> Enables browsing,
+                  ordering, shipment tracking, product reviews, and vendor chat.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Project 4: DigitalMarket Place -->
+            <div
+              class="p-6 bg-slate-900 rounded-xl border border-slate-800 project-details"
+            >
+              <h5 class="text-xl font-bold text-white mb-2">
+                DigitalMarket Place (AI-Integrated)
+              </h5>
+              <p class="text-slate-400 mb-4">
+                A multi-vendor eCommerce platform for digital products (source
+                codes, audio, video). Features secure and instant downloads, and
+                integrates an AI business assistant for performance analysis and
+                optimization.
+              </p>
+              <p class="text-white font-semibold mb-2">Key Components:</p>
+              <ul class="text-sm space-y-1">
+                <li>
+                  <strong>AI Integration:</strong> An AI-powered business
+                  assistant helps admins and sellers analyze performance and
+                  optimize listings.
+                </li>
+                <li>
+                  <strong>Admin Panel:</strong> Oversees vendors, digital
+                  products, payments, AI analytics, and system management.
+                </li>
+                <li>
+                  <strong>Vendor Panel:</strong> Allows sellers to upload/manage
+                  digital assets, track sales, and receive AI insights.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Project 5: TaungooQuiz -->
+            <div
+              class="p-6 bg-slate-900 rounded-xl border border-slate-800 project-details"
+            >
+              <h5 class="text-xl font-bold text-white mb-2">
+                TaungooQuiz (Cross-Platform Mobile App)
+              </h5>
+              <p class="text-slate-400 mb-4">
+                A cross-platform mobile quiz application (Flutter frontend,
+                Laravel backend) providing an interactive learning experience
+                with multiple quiz types, integrated with Firebase for real-time
+                data synchronization.
+              </p>
+              <p class="text-white font-semibold mb-2">Key Components:</p>
+              <ul class="text-sm space-y-1">
+                <li>
+                  <strong>Admin Backend (Laravel):</strong> Manages quiz
+                  categories, questions, users, and scoring logic.
+                </li>
+                <li>
+                  <strong>Mobile App (Flutter):</strong> User-facing interface
+                  supporting multiple quiz formats and real-time progress
+                  updates.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Sidebar Column (Responsibilities & Achievements) -->
+          <div class="lg:col-span-1 space-y-12">
+            <!-- Position of Responsibility -->
+            <div
+              class="p-6 bg-slate-900 rounded-xl border border-accent-blue/50"
+            >
+              <h4
+                class="text-xl font-bold text-white mb-4 flex items-center gap-2 text-accent-blue"
+              >
+                <i data-lucide="award" class="w-5 h-5"></i> Position of
+                Responsibility
+              </h4>
+              <p class="text-sm text-slate-300 font-semibold">
+                Team Lead | Developer Society, University of Computer Studies
+                (Taungoo)
+              </p>
+              <p class="text-xs text-slate-400 italic mb-3">(2023 – Present)</p>
+              <ul class="text-sm space-y-2 text-slate-400 project-details">
+                <li>
+                  Leads a team of developers in managing client projects and
+                  communications.
+                </li>
+                <li>
+                  Guides junior students in software development and provides
+                  academic advice.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Achievements/Hobbies -->
+            <div class="p-6 bg-slate-900 rounded-xl border border-slate-800">
+              <h4
+                class="text-xl font-bold text-white mb-4 flex items-center gap-2 text-white"
+              >
+                <i data-lucide="zap" class="w-5 h-5 text-accent-green"></i>
+                Achievements & Focus
+              </h4>
+              <ul class="text-sm text-slate-300 achievements-list">
+                <li>
+                  <i
+                    data-lucide="check-circle"
+                    class="w-4 h-4 text-accent-green"
+                  ></i>
+                  Represented university at national-level product exhibitions.
+                </li>
+                <li>
+                  <i
+                    data-lucide="check-circle"
+                    class="w-4 h-4 text-accent-green"
+                  ></i>
+                  Delivered multiple client projects as a freelance full-stack
+                  developer.
+                </li>
+                <li>
+                  <i data-lucide="code" class="w-4 h-4 text-accent-green"></i>
+                  Passionate about AI, open-source coding, and mentoring peers
+                  in software development.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END Kyaw Naing's Detailed Portfolio Section -->
 
     <!-- Contact CTA -->
     <section
